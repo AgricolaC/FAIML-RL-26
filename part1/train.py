@@ -1,6 +1,14 @@
-"""Training script for REINFORCE and Actor-Critic variants on Hopper-v4.
+"""Training script for custom REINFORCE and Actor-Critic variants on Hopper-v4.
 
-Usage examples:
+Design goals
+------------
+- Drives the main RL interaction loop (collecting rollouts and triggering updates).
+- Evaluates the policy deterministically at fixed intervals and saves best models.
+- Logs comprehensive metrics (returns, lengths, TD errors) to TensorBoard.
+- Differentiates between MDP termination and time-limit truncation for correct bootstrapping.
+
+Usage
+-----
     python train.py --algorithm reinforce --episodes 2000 --seed 1
     python train.py --algorithm ac_td --episodes 2000 --seed 1 --critic-lr 1e-3
 """

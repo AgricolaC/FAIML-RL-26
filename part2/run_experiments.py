@@ -90,7 +90,7 @@ def run_baselines(seeds):
     print("="*74)
     for algo in ["ppo", "sac"]:
         for env_type in ["source", "target"]:
-            for comp_mode in ["eqsteps", "eqtime"]:
+            for comp_mode in ["eqsteps"]:
                 for seed in seeds:
                     kwargs = {"timesteps": 500000}
                     if comp_mode == "eqtime":

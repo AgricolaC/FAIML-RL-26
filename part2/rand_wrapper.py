@@ -1,3 +1,18 @@
+"""Domain Randomization environment wrapper for PandaGym.
+
+Design goals
+------------
+- Intercepts environment resets to inject random physics properties (mass).
+- Implements Uniform Domain Randomization (UDR) across a fixed continuous range.
+- Implements Active Domain Randomization (ADR) using performance-based boundary expansion.
+- Maintains and logs boundary states directly to TensorBoard for tracking ADR evolution.
+
+Usage
+-----
+    # Internally wrapped during environment creation:
+    env = gym.make("PandaPush-v3")
+    env = RandomizationWrapper(env, mode="udr", mass_range=(0.1, 15.0))
+"""
 import numpy as np
 import gymnasium as gym
 import os

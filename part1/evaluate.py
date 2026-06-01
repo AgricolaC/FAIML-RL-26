@@ -1,6 +1,14 @@
 """Evaluate a trained Hopper-v4 policy from a checkpoint.
 
-Usage:
+Design goals
+------------
+- Loads a fully trained custom PyTorch policy and restores its architecture.
+- Runs strict deterministic evaluation rollouts for reproducible metrics.
+- Tracks and averages both episodic returns and episode lengths (survival).
+- Supports video recording to visualize hopper behaviors (e.g., stuttering vs hopping).
+
+Usage
+-----
     python evaluate.py --model-path results/reinforce/seed_1/model.pt --episodes 10
     python evaluate.py --model-path results/ac_td/seed_1/model.pt --render
     python evaluate.py --model-path results/ac_mc/seed_1/model.pt --record-video videos/

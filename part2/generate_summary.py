@@ -29,7 +29,7 @@ def parse_run_name(dir_name):
         algo, env_type, base_strategy, mass_range, lr, seed_str, mode = m.groups()
         strategy = f"{base_strategy}_{mass_range}" if mass_range else base_strategy
         comp_mode = mode if mode else "eqsteps"
-        lr_val = lr if lr else "1e-3"
+        lr_val = lr if lr else ("3e-4" if algo == "ppo" else "1e-3")
         return algo, env_type, strategy, int(seed_str), comp_mode, lr_val
 
     return None, None, None, None, None, None

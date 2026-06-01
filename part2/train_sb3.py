@@ -1,3 +1,17 @@
+"""Training script for PPO and SAC algorithms on PandaPush-v3.
+
+Design goals
+------------
+- Provides a unified training loop for Stable Baselines 3 implementations.
+- Supports both standard single-environment training and vectorized environments for PPO.
+- Integrates Domain Randomization (UDR and ADR) wrappers seamlessly.
+- Configures evaluation callbacks for periodic performance tracking.
+
+Usage
+-----
+    python train_sb3.py --algo ppo --env-type source --seed 1 --strategy udr --mass-range 0.1 15.0
+    python train_sb3.py --algo sac --env-type target --seed 2 --strategy adr --mass-range 0.1 15.0
+"""
 import argparse
 import os
 import time

@@ -1,3 +1,17 @@
+"""Evaluation and inference script for trained SB3 policies on PandaPush-v3.
+
+Design goals
+------------
+- Provides deterministic evaluation of saved PPO and SAC checkpoints.
+- Evaluates policies on either the 'source' or 'target' environments.
+- Exposes an API (`evaluate()`) for programmatic evaluation across mass ranges.
+- Supports rendering and video recording for visual inspection of policy behaviors.
+
+Usage
+-----
+    python eval_sb3.py --algo ppo --model-path results/ppo_source/best_model.zip --env-type target
+    python eval_sb3.py --algo sac --model-path results/sac_source/final_model.zip --render
+"""
 import argparse
 import os
 

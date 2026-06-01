@@ -1,3 +1,18 @@
+"""Agent definitions for REINFORCE and Actor-Critic variants on Hopper-v4.
+
+Design goals
+------------
+- Implements a unified Policy network containing both Actor and Critic heads.
+- Provides specialized parameter grouping for disjoint optimizer updates.
+- Centralizes the action sampling and log-probability calculations.
+- Contains the core update rules for 6 algorithmic variants (REINFORCE, Actor-Critic).
+
+Usage
+-----
+    # Internally instantiated by the training loop:
+    policy = Policy(state_space, action_space)
+    agent = Agent(policy, algorithm="ac_td", lr=1e-3, critic_lr=3e-3)
+"""
 import numpy as np
 import torch
 import torch.nn.functional as F
