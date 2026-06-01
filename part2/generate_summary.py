@@ -7,32 +7,48 @@ from eval_sb3 import evaluate
 
 import re
 
-def parse_run_name(dir_name):
+def parse_run_name(dir_name, model_path):
+    algo, env_type, strategy, seed, comp_mode = None, None, None, None, None
+    
     # Handle sweep_ prefix (hyperparameter sweep runs)
     if dir_name.startswith("sweep_"):
         m = re.match(r'^sweep_(ppo|sac)_lr([\de.\-]+)(?:_default)?_seed(\d+)$', dir_name)
         if m:
-            return m.group(1), "source", "none", int(m.group(3)), "eqsteps", m.group(2)
+            algo, env_type, strategy, seed, comp_mode = m.group(1), "source", "none", int(m.group(3)), "eqsteps"
+    else:
+        # Standard format
+        m = re.match(
+            r'^(ppo|sac)_(source|target)_(none|udr|adr)'
+            r'(?:_([\d.]+-[\d.]+))?'      # optional: mass range e.g. 0.5-5.5
+            r'(?:_lr([\de.\-]+))?'        # optional: lr e.g. 3e-4, 1e-3
+            r'_seed(\d+)'
+            r'(?:_(eqtime|eqsteps))?$',   # optional: comparison mode
+            dir_name
+        )
+        if m:
+            algo, env_type, base_strategy, mass_range, _lr_str, seed_str, mode = m.groups()
+            strategy = f"{base_strategy}_{mass_range}" if mass_range else base_strategy
+            comp_mode = mode if mode else "eqsteps"
+            seed = int(seed_str)
+
+    if not algo:
         return None, None, None, None, None, None
 
-    # Standard format:
-    # {algo}_{env}_{strategy}[_{mass_range}][_lr{lr}]_seed{N}[_{mode}]
-    m = re.match(
-        r'^(ppo|sac)_(source|target)_(none|udr|adr)'
-        r'(?:_([\d.]+-[\d.]+))?'      # optional: mass range e.g. 0.5-5.5
-        r'(?:_lr([\de.\-]+))?'        # optional: lr e.g. 3e-4, 1e-3
-        r'_seed(\d+)'
-        r'(?:_(eqtime|eqsteps))?$',   # optional: comparison mode
-        dir_name
-    )
-    if m:
-        algo, env_type, base_strategy, mass_range, lr, seed_str, mode = m.groups()
-        strategy = f"{base_strategy}_{mass_range}" if mass_range else base_strategy
-        comp_mode = mode if mode else "eqsteps"
-        lr_val = lr if lr else ("3e-4" if algo == "ppo" else "1e-3")
-        return algo, env_type, strategy, int(seed_str), comp_mode, lr_val
+    # Load model to get EXACT learning rate
+    try:
+        from stable_baselines3 import PPO, SAC
+        if algo == "ppo":
+            model = PPO.load(model_path, device="cpu")
+        else:
+            model = SAC.load(model_path, device="cpu")
+        lr_float = model.learning_rate
+        # Format 0.0003 -> 3e-4, 0.001 -> 1e-3
+        lr_str = f"{lr_float:.0e}".replace("e-0", "e-")
+    except Exception as e:
+        print(f"Warning: Could not read learning rate from {model_path}: {e}")
+        lr_str = "unknown"
 
-    return None, None, None, None, None, None
+    return algo, env_type, strategy, seed, comp_mode, lr_str
 
 def main():
     results_dir = "results"
@@ -64,7 +80,7 @@ def main():
     
     for model_path in sorted(model_paths):
         dir_name = os.path.basename(os.path.dirname(model_path))
-        algo, train_env, strategy, seed, comp_mode, lr = parse_run_name(dir_name)
+        algo, train_env, strategy, seed, comp_mode, lr = parse_run_name(dir_name, model_path)
         
         if not algo:
             print(f"Skipping {dir_name}: could not parse naming format.")

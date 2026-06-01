@@ -10,38 +10,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.6817484400000007,
-          "std_return": 1.6169843356238076,
+          "mean_return": -3.7484174999999995,
+          "std_return": 1.877234191091226,
           "success_rate": 0.2,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.6817484400000007,
-          "std_return": 1.6169843356238076,
-          "success_rate": 0.2,
-          "episodes": 50
-        }
-      }
-    },
-    {
-      "run_name": "ppo_source_none_seed1_eqtime",
-      "algorithm": "ppo",
-      "train_env": "source",
-      "strategy": "none",
-      "seed": 1,
-      "comparison_mode": "eqtime",
-      "lr": "3e-4",
-      "evaluations": {
-        "source": {
-          "mean_return": -3.6817484400000007,
-          "std_return": 1.6169843356238076,
-          "success_rate": 0.2,
-          "episodes": 50
-        },
-        "target": {
-          "mean_return": -3.6817484400000007,
-          "std_return": 1.6169843356238076,
-          "success_rate": 0.2,
+          "mean_return": -3.45724576,
+          "std_return": 1.9569787967435985,
+          "success_rate": 0.1,
           "episodes": 50
         }
       }
@@ -56,38 +33,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.6283803599999995,
-          "std_return": 2.040533425098945,
-          "success_rate": 0.2,
+          "mean_return": -3.5754618199999992,
+          "std_return": 1.9188375573912733,
+          "success_rate": 0.14,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.6283803599999995,
-          "std_return": 2.040533425098945,
-          "success_rate": 0.2,
-          "episodes": 50
-        }
-      }
-    },
-    {
-      "run_name": "ppo_source_none_seed2_eqtime",
-      "algorithm": "ppo",
-      "train_env": "source",
-      "strategy": "none",
-      "seed": 2,
-      "comparison_mode": "eqtime",
-      "lr": "3e-4",
-      "evaluations": {
-        "source": {
-          "mean_return": -3.6283803599999995,
-          "std_return": 2.040533425098945,
-          "success_rate": 0.2,
-          "episodes": 50
-        },
-        "target": {
-          "mean_return": -3.6283803599999995,
-          "std_return": 2.040533425098945,
-          "success_rate": 0.2,
+          "mean_return": -2.9829549399999995,
+          "std_return": 1.9612929557916985,
+          "success_rate": 0.1,
           "episodes": 50
         }
       }
@@ -102,38 +56,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.08524404,
-          "std_return": 1.917909961066754,
-          "success_rate": 0.3,
+          "mean_return": -2.8891360399999995,
+          "std_return": 2.1552338339094805,
+          "success_rate": 0.12,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.08524404,
-          "std_return": 1.917909961066754,
-          "success_rate": 0.3,
-          "episodes": 50
-        }
-      }
-    },
-    {
-      "run_name": "ppo_source_none_seed3_eqtime",
-      "algorithm": "ppo",
-      "train_env": "source",
-      "strategy": "none",
-      "seed": 3,
-      "comparison_mode": "eqtime",
-      "lr": "3e-4",
-      "evaluations": {
-        "source": {
-          "mean_return": -3.08524404,
-          "std_return": 1.917909961066754,
-          "success_rate": 0.3,
-          "episodes": 50
-        },
-        "target": {
-          "mean_return": -3.08524404,
-          "std_return": 1.917909961066754,
-          "success_rate": 0.3,
+          "mean_return": -3.28853282,
+          "std_return": 2.005388157685257,
+          "success_rate": 0.14,
           "episodes": 50
         }
       }
@@ -148,38 +79,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.6817484400000007,
-          "std_return": 1.6169843356238076,
-          "success_rate": 0.2,
+          "mean_return": -3.3237945,
+          "std_return": 2.051177044910578,
+          "success_rate": 0.14,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.6817484400000007,
-          "std_return": 1.6169843356238076,
-          "success_rate": 0.2,
-          "episodes": 50
-        }
-      }
-    },
-    {
-      "run_name": "ppo_target_none_seed1_eqtime",
-      "algorithm": "ppo",
-      "train_env": "target",
-      "strategy": "none",
-      "seed": 1,
-      "comparison_mode": "eqtime",
-      "lr": "3e-4",
-      "evaluations": {
-        "source": {
-          "mean_return": -3.6817484400000007,
-          "std_return": 1.6169843356238076,
-          "success_rate": 0.2,
-          "episodes": 50
-        },
-        "target": {
-          "mean_return": -3.6817484400000007,
-          "std_return": 1.6169843356238076,
-          "success_rate": 0.2,
+          "mean_return": -3.56550954,
+          "std_return": 1.9307356924928198,
+          "success_rate": 0.14,
           "episodes": 50
         }
       }
@@ -194,38 +102,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.6283803599999995,
-          "std_return": 2.040533425098945,
+          "mean_return": -3.305305,
+          "std_return": 2.054645373808512,
           "success_rate": 0.2,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.6283803599999995,
-          "std_return": 2.040533425098945,
-          "success_rate": 0.2,
-          "episodes": 50
-        }
-      }
-    },
-    {
-      "run_name": "ppo_target_none_seed2_eqtime",
-      "algorithm": "ppo",
-      "train_env": "target",
-      "strategy": "none",
-      "seed": 2,
-      "comparison_mode": "eqtime",
-      "lr": "3e-4",
-      "evaluations": {
-        "source": {
-          "mean_return": -3.6283803599999995,
-          "std_return": 2.040533425098945,
-          "success_rate": 0.2,
-          "episodes": 50
-        },
-        "target": {
-          "mean_return": -3.6283803599999995,
-          "std_return": 2.040533425098945,
-          "success_rate": 0.2,
+          "mean_return": -3.5581368399999995,
+          "std_return": 1.9461023346888349,
+          "success_rate": 0.18,
           "episodes": 50
         }
       }
@@ -240,38 +125,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.08524404,
-          "std_return": 1.917909961066754,
-          "success_rate": 0.3,
+          "mean_return": -3.04582714,
+          "std_return": 2.0055242293109803,
+          "success_rate": 0.2,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.08524404,
-          "std_return": 1.917909961066754,
-          "success_rate": 0.3,
-          "episodes": 50
-        }
-      }
-    },
-    {
-      "run_name": "ppo_target_none_seed3_eqtime",
-      "algorithm": "ppo",
-      "train_env": "target",
-      "strategy": "none",
-      "seed": 3,
-      "comparison_mode": "eqtime",
-      "lr": "3e-4",
-      "evaluations": {
-        "source": {
-          "mean_return": -3.08524404,
-          "std_return": 1.917909961066754,
-          "success_rate": 0.3,
-          "episodes": 50
-        },
-        "target": {
-          "mean_return": -3.08524404,
-          "std_return": 1.917909961066754,
-          "success_rate": 0.3,
+          "mean_return": -3.75783036,
+          "std_return": 1.8974540175590002,
+          "success_rate": 0.12,
           "episodes": 50
         }
       }
@@ -286,15 +148,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -0.90541884,
-          "std_return": 1.2502842821375044,
-          "success_rate": 0.88,
+          "mean_return": -1.0230864199999998,
+          "std_return": 1.3337522730340459,
+          "success_rate": 0.84,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.9813406599999999,
-          "std_return": 1.9835552783611112,
-          "success_rate": 0.72,
+          "mean_return": -1.53016592,
+          "std_return": 1.9004852517469408,
+          "success_rate": 0.88,
           "episodes": 50
         }
       }
@@ -309,15 +171,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -2.5113111,
-          "std_return": 2.2783978405363734,
-          "success_rate": 0.64,
+          "mean_return": -1.9366285399999998,
+          "std_return": 2.2766923926830183,
+          "success_rate": 0.8,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.9860037,
-          "std_return": 1.8399363586102238,
-          "success_rate": 0.62,
+          "mean_return": -1.6037800000000002,
+          "std_return": 1.7810260146517454,
+          "success_rate": 0.78,
           "episodes": 50
         }
       }
@@ -332,15 +194,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -2.3692495599999996,
-          "std_return": 2.194034248640291,
-          "success_rate": 0.64,
+          "mean_return": -1.63565222,
+          "std_return": 1.8016239998718078,
+          "success_rate": 0.62,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.5299030599999996,
-          "std_return": 2.4745930367540874,
-          "success_rate": 0.58,
+          "mean_return": -2.2584963,
+          "std_return": 2.0110011839715187,
+          "success_rate": 0.62,
           "episodes": 50
         }
       }
@@ -355,14 +217,14 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -0.86139214,
-          "std_return": 1.1988898090320228,
-          "success_rate": 0.98,
+          "mean_return": -0.66532772,
+          "std_return": 0.6992944099956767,
+          "success_rate": 0.94,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.98869734,
-          "std_return": 1.4368617187618664,
+          "mean_return": -0.94535712,
+          "std_return": 1.29542437186259,
           "success_rate": 0.96,
           "episodes": 50
         }
@@ -378,14 +240,14 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -0.9174199399999999,
-          "std_return": 1.3607728089861497,
-          "success_rate": 0.92,
+          "mean_return": -0.5459394000000001,
+          "std_return": 0.3545143433502797,
+          "success_rate": 0.94,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.8670493400000001,
-          "std_return": 1.0670094348783727,
+          "mean_return": -0.8157805599999999,
+          "std_return": 1.2807382712799233,
           "success_rate": 0.92,
           "episodes": 50
         }
@@ -401,15 +263,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -1.46632722,
-          "std_return": 1.6338405831319196,
-          "success_rate": 0.78,
+          "mean_return": -1.1612854999999997,
+          "std_return": 1.3569865980686948,
+          "success_rate": 0.62,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.46234454,
-          "std_return": 1.6439523090276214,
-          "success_rate": 0.82,
+          "mean_return": -1.25659838,
+          "std_return": 1.3982919984854365,
+          "success_rate": 0.7,
           "episodes": 50
         }
       }
@@ -424,15 +286,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -2.80025118,
-          "std_return": 2.118792854548407,
-          "success_rate": 0.5,
+          "mean_return": -2.6403885600000008,
+          "std_return": 1.9779283843519024,
+          "success_rate": 0.34,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.56586348,
-          "std_return": 1.973611391434456,
-          "success_rate": 0.38,
+          "mean_return": -3.1093508200000004,
+          "std_return": 1.8982559425746646,
+          "success_rate": 0.46,
           "episodes": 50
         }
       }
@@ -447,15 +309,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.42915028,
-          "std_return": 1.929549548192241,
-          "success_rate": 0.14,
+          "mean_return": -3.52862214,
+          "std_return": 2.8150700534165325,
+          "success_rate": 0.22,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.43740706,
-          "std_return": 2.2015775021030297,
-          "success_rate": 0.2,
+          "mean_return": -3.5587530000000003,
+          "std_return": 2.0759996479969645,
+          "success_rate": 0.24,
           "episodes": 50
         }
       }
@@ -470,14 +332,14 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -1.3895167400000004,
-          "std_return": 1.7009101262121267,
-          "success_rate": 0.7,
+          "mean_return": -1.8994220000000002,
+          "std_return": 1.946864588034679,
+          "success_rate": 0.8,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.2088399400000003,
-          "std_return": 2.002728095816099,
+          "mean_return": -2.0447956599999997,
+          "std_return": 1.6836533664169429,
           "success_rate": 0.54,
           "episodes": 50
         }
@@ -493,15 +355,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.7673453200000004,
-          "std_return": 1.8627220594357972,
-          "success_rate": 0.16,
+          "mean_return": -3.40964032,
+          "std_return": 1.994957043512992,
+          "success_rate": 0.12,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.2537834400000003,
-          "std_return": 1.9817301634814883,
-          "success_rate": 0.22,
+          "mean_return": -3.880275019999999,
+          "std_return": 2.057784978320393,
+          "success_rate": 0.28,
           "episodes": 50
         }
       }
@@ -516,15 +378,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.25551132,
-          "std_return": 2.29489693306716,
-          "success_rate": 0.4,
+          "mean_return": -2.88449118,
+          "std_return": 2.0727662050012943,
+          "success_rate": 0.5,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.7050550999999996,
-          "std_return": 1.9980328308809867,
-          "success_rate": 0.3,
+          "mean_return": -2.5164585600000002,
+          "std_return": 2.269404358622263,
+          "success_rate": 0.28,
           "episodes": 50
         }
       }
@@ -539,15 +401,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -4.25991436,
-          "std_return": 1.7072142943740456,
-          "success_rate": 0.24,
+          "mean_return": -3.38539848,
+          "std_return": 1.927134228120151,
+          "success_rate": 0.26,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.7790166999999997,
-          "std_return": 2.038330457175325,
-          "success_rate": 0.14,
+          "mean_return": -3.5744899000000006,
+          "std_return": 1.7531452407673043,
+          "success_rate": 0.12,
           "episodes": 50
         }
       }
@@ -562,15 +424,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -1.06074198,
-          "std_return": 1.85172330045169,
-          "success_rate": 0.9,
+          "mean_return": -0.51735062,
+          "std_return": 0.5105327718240188,
+          "success_rate": 0.92,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.69271872,
-          "std_return": 0.7589791154566783,
-          "success_rate": 0.94,
+          "mean_return": -0.61666972,
+          "std_return": 0.4246951169250732,
+          "success_rate": 0.96,
           "episodes": 50
         }
       }
@@ -585,14 +447,14 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -1.40384848,
-          "std_return": 2.076034802063311,
-          "success_rate": 0.88,
+          "mean_return": -1.4658899399999998,
+          "std_return": 2.38655509118093,
+          "success_rate": 0.84,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.2540275199999997,
-          "std_return": 1.3540890083972505,
+          "mean_return": -1.3412543399999999,
+          "std_return": 1.3957091916351718,
           "success_rate": 0.9,
           "episodes": 50
         }
@@ -608,15 +470,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -1.53141292,
-          "std_return": 2.2266069547020804,
-          "success_rate": 0.88,
+          "mean_return": -1.1651198,
+          "std_return": 1.6050435115277468,
+          "success_rate": 0.8,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.0489277399999999,
-          "std_return": 1.2815548642742347,
-          "success_rate": 0.92,
+          "mean_return": -1.2924456599999998,
+          "std_return": 1.6975031589201783,
+          "success_rate": 0.82,
           "episodes": 50
         }
       }
@@ -631,15 +493,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -4.49311904,
-          "std_return": 4.336256058895789,
-          "success_rate": 0.1,
+          "mean_return": -5.15169926,
+          "std_return": 5.150444881453057,
+          "success_rate": 0.22,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.3535226400000004,
-          "std_return": 1.8373045779300585,
-          "success_rate": 0.24,
+          "mean_return": -4.36217624,
+          "std_return": 2.2337579156482876,
+          "success_rate": 0.08,
           "episodes": 50
         }
       }
@@ -654,15 +516,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -0.45840803999999996,
-          "std_return": 0.3131472622854596,
-          "success_rate": 1.0,
+          "mean_return": -0.40855919999999996,
+          "std_return": 0.26941672904665737,
+          "success_rate": 0.94,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.5429246000000001,
-          "std_return": 0.413757894934852,
-          "success_rate": 0.98,
+          "mean_return": -0.4451248799999999,
+          "std_return": 0.30165614352680703,
+          "success_rate": 1.0,
           "episodes": 50
         }
       }
@@ -677,15 +539,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -1.4788649,
-          "std_return": 1.3761011817001574,
-          "success_rate": 0.86,
+          "mean_return": -1.7163818999999998,
+          "std_return": 1.8300736859766082,
+          "success_rate": 0.78,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.96194422,
-          "std_return": 1.2109216146958528,
-          "success_rate": 0.88,
+          "mean_return": -0.9800488599999998,
+          "std_return": 1.1341244797624643,
+          "success_rate": 0.82,
           "episodes": 50
         }
       }
@@ -700,15 +562,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -2.39290484,
-          "std_return": 1.9006754862511206,
-          "success_rate": 0.46,
+          "mean_return": -2.3075102400000005,
+          "std_return": 2.0053101303936463,
+          "success_rate": 0.6,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.41945436,
-          "std_return": 2.150947678891588,
-          "success_rate": 0.44,
+          "mean_return": -2.32619598,
+          "std_return": 2.1558627807124413,
+          "success_rate": 0.58,
           "episodes": 50
         }
       }
@@ -723,14 +585,14 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -0.8156498999999999,
-          "std_return": 0.7662745013571376,
-          "success_rate": 0.98,
+          "mean_return": -0.73048694,
+          "std_return": 0.43474245889452345,
+          "success_rate": 0.96,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.15205424,
-          "std_return": 1.0942035150951135,
+          "mean_return": -1.0513227400000003,
+          "std_return": 1.1720833374024018,
           "success_rate": 0.9,
           "episodes": 50
         }
@@ -746,15 +608,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.0118765600000006,
-          "std_return": 2.330334934827834,
-          "success_rate": 0.46,
+          "mean_return": -2.21942378,
+          "std_return": 2.2335839495198946,
+          "success_rate": 0.56,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.0034574199999997,
-          "std_return": 1.9468479616609315,
-          "success_rate": 0.36,
+          "mean_return": -2.8670073400000002,
+          "std_return": 2.049977011992238,
+          "success_rate": 0.34,
           "episodes": 50
         }
       }
@@ -769,15 +631,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -3.12388694,
-          "std_return": 2.045865906840733,
-          "success_rate": 0.34,
+          "mean_return": -3.0245446000000005,
+          "std_return": 1.9952079896517656,
+          "success_rate": 0.32,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.2815933,
-          "std_return": 1.8227552473903925,
-          "success_rate": 0.34,
+          "mean_return": -2.8271832600000004,
+          "std_return": 2.0616808391383454,
+          "success_rate": 0.3,
           "episodes": 50
         }
       }
@@ -792,15 +654,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -2.1338128800000002,
-          "std_return": 4.710973706982507,
+          "mean_return": -1.47842152,
+          "std_return": 1.6569680786742182,
           "success_rate": 0.74,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.0793969,
-          "std_return": 1.9939471811096625,
-          "success_rate": 0.68,
+          "mean_return": -1.6920097400000003,
+          "std_return": 1.8102640344688152,
+          "success_rate": 0.54,
           "episodes": 50
         }
       }
@@ -815,15 +677,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -3.7037135800000005,
-          "std_return": 1.8404858941548354,
+          "mean_return": -3.1829034000000003,
+          "std_return": 2.185439494576741,
           "success_rate": 0.18,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.3112239399999996,
-          "std_return": 1.9962399467329812,
-          "success_rate": 0.24,
+          "mean_return": -3.08250334,
+          "std_return": 1.9096873435304809,
+          "success_rate": 0.2,
           "episodes": 50
         }
       }
@@ -838,15 +700,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -0.5925832799999999,
-          "std_return": 0.35325896998559225,
+          "mean_return": -0.64588042,
+          "std_return": 0.4906683294480332,
           "success_rate": 1.0,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.7960881999999998,
-          "std_return": 1.020907725732938,
-          "success_rate": 0.96,
+          "mean_return": -0.64050686,
+          "std_return": 0.519264689458007,
+          "success_rate": 0.92,
           "episodes": 50
         }
       }
@@ -861,15 +723,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -1.0975312799999997,
-          "std_return": 1.9237848646257414,
-          "success_rate": 0.96,
+          "mean_return": -1.09494602,
+          "std_return": 1.4685956396519975,
+          "success_rate": 0.94,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.4863162,
-          "std_return": 1.6716224830500097,
-          "success_rate": 0.86,
+          "mean_return": -1.22989342,
+          "std_return": 1.318669122823464,
+          "success_rate": 0.78,
           "episodes": 50
         }
       }
@@ -884,15 +746,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -0.9394502400000002,
-          "std_return": 1.0732071018704183,
-          "success_rate": 0.84,
+          "mean_return": -1.05666934,
+          "std_return": 1.375211181400422,
+          "success_rate": 0.86,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.80408208,
-          "std_return": 0.8018182581249405,
-          "success_rate": 0.94,
+          "mean_return": -1.00786992,
+          "std_return": 1.0280753614790277,
+          "success_rate": 0.86,
           "episodes": 50
         }
       }
@@ -907,15 +769,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -0.5897615799999999,
-          "std_return": 0.5990999883347049,
-          "success_rate": 0.98,
+          "mean_return": -0.81398584,
+          "std_return": 1.294011182754575,
+          "success_rate": 1.0,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.7258079799999999,
-          "std_return": 0.6693390389731796,
-          "success_rate": 0.98,
+          "mean_return": -0.63737596,
+          "std_return": 0.6799435495416942,
+          "success_rate": 1.0,
           "episodes": 50
         }
       }
@@ -930,15 +792,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -0.47397577999999996,
-          "std_return": 0.32475055332462727,
+          "mean_return": -0.5633713400000001,
+          "std_return": 0.40922890890095287,
           "success_rate": 1.0,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.5984129,
-          "std_return": 0.3497402296005565,
-          "success_rate": 1.0,
+          "mean_return": -0.46850428,
+          "std_return": 0.31935518700750987,
+          "success_rate": 0.96,
           "episodes": 50
         }
       }
@@ -953,15 +815,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -0.4785113200000001,
-          "std_return": 0.42087485566060795,
+          "mean_return": -0.53799422,
+          "std_return": 0.29770989465930014,
           "success_rate": 1.0,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.5300138,
-          "std_return": 0.33088303479640657,
-          "success_rate": 1.0,
+          "mean_return": -0.42000922,
+          "std_return": 0.30426956464768473,
+          "success_rate": 0.98,
           "episodes": 50
         }
       }
@@ -976,15 +838,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -0.79154348,
-          "std_return": 0.8307972780142515,
-          "success_rate": 0.98,
+          "mean_return": -1.16376486,
+          "std_return": 1.555698322349189,
+          "success_rate": 0.96,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.929538,
-          "std_return": 0.8898350209636839,
-          "success_rate": 0.9,
+          "mean_return": -0.97161942,
+          "std_return": 0.8201024735977838,
+          "success_rate": 0.98,
           "episodes": 50
         }
       }
@@ -999,15 +861,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -1.8831334000000002,
-          "std_return": 2.346383106760838,
-          "success_rate": 0.78,
+          "mean_return": -2.2579264599999997,
+          "std_return": 2.4075236376102995,
+          "success_rate": 0.7,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.6177223399999996,
-          "std_return": 1.7162003705507654,
-          "success_rate": 0.6,
+          "mean_return": -2.1900759400000003,
+          "std_return": 2.212134460432154,
+          "success_rate": 0.64,
           "episodes": 50
         }
       }
@@ -1022,15 +884,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.30796074,
-          "std_return": 6.71367541224187,
-          "success_rate": 0.7,
+          "mean_return": -2.28609048,
+          "std_return": 3.907363257901611,
+          "success_rate": 0.66,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.8960319400000003,
-          "std_return": 2.021207067136719,
-          "success_rate": 0.64,
+          "mean_return": -1.4137531799999998,
+          "std_return": 1.5466198565023364,
+          "success_rate": 0.74,
           "episodes": 50
         }
       }
@@ -1045,15 +907,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -3.58557834,
-          "std_return": 1.9261100714645216,
+          "mean_return": -3.3354281199999996,
+          "std_return": 2.010138262894139,
           "success_rate": 0.2,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.26849058,
-          "std_return": 2.0007675057503516,
-          "success_rate": 0.22,
+          "mean_return": -3.59632032,
+          "std_return": 1.9753864312383684,
+          "success_rate": 0.18,
           "episodes": 50
         }
       }
@@ -1068,15 +930,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.5842238399999995,
-          "std_return": 2.1186336669008767,
-          "success_rate": 0.2,
+          "mean_return": -3.2791024000000006,
+          "std_return": 1.9650348221331653,
+          "success_rate": 0.26,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.73541152,
-          "std_return": 1.7771259566974564,
-          "success_rate": 0.2,
+          "mean_return": -3.5031365599999997,
+          "std_return": 1.8707838746663727,
+          "success_rate": 0.24,
           "episodes": 50
         }
       }
@@ -1091,14 +953,14 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -1.4454544599999999,
-          "std_return": 4.038952258326672,
+          "mean_return": -0.6002578399999999,
+          "std_return": 0.9506505174808323,
           "success_rate": 1.0,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.5853881000000001,
-          "std_return": 0.40022175516617037,
+          "mean_return": -0.48157034000000004,
+          "std_return": 0.33175681705843574,
           "success_rate": 1.0,
           "episodes": 50
         }
@@ -1114,15 +976,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.85783294,
-          "std_return": 1.9428616513377623,
-          "success_rate": 0.32,
+          "mean_return": -2.9938671799999996,
+          "std_return": 2.224532633777969,
+          "success_rate": 0.2,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.15475532,
-          "std_return": 2.163970412714568,
-          "success_rate": 0.36,
+          "mean_return": -3.541270579999999,
+          "std_return": 2.1392120502119383,
+          "success_rate": 0.22,
           "episodes": 50
         }
       }
@@ -1137,15 +999,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -0.5786367000000001,
-          "std_return": 0.5753827657775388,
-          "success_rate": 0.98,
+          "mean_return": -0.87276898,
+          "std_return": 1.107208103111163,
+          "success_rate": 0.9,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.58384568,
-          "std_return": 0.5096252682185388,
-          "success_rate": 0.92,
+          "mean_return": -0.52023212,
+          "std_return": 0.327447199694402,
+          "success_rate": 0.96,
           "episodes": 50
         }
       }
@@ -1160,15 +1022,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.3639471199999997,
-          "std_return": 1.841026032094339,
-          "success_rate": 0.32,
+          "mean_return": -3.7362773199999997,
+          "std_return": 1.652135599424883,
+          "success_rate": 0.22,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.55844394,
-          "std_return": 1.7921883981744375,
-          "success_rate": 0.12,
+          "mean_return": -3.6353225999999994,
+          "std_return": 1.9500392156222193,
+          "success_rate": 0.2,
           "episodes": 50
         }
       }
@@ -1183,15 +1045,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -1.2031276999999998,
-          "std_return": 1.6094123358273509,
-          "success_rate": 0.82,
+          "mean_return": -1.62711884,
+          "std_return": 2.0034457292116934,
+          "success_rate": 0.8,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.80268694,
-          "std_return": 2.1146089437327498,
-          "success_rate": 0.84,
+          "mean_return": -2.04504294,
+          "std_return": 1.9637721469578329,
+          "success_rate": 0.62,
           "episodes": 50
         }
       }
@@ -1206,15 +1068,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -1.117856,
-          "std_return": 1.4943431710948325,
-          "success_rate": 0.94,
+          "mean_return": -1.4071184200000002,
+          "std_return": 2.572068710790955,
+          "success_rate": 0.9,
           "episodes": 50
         },
         "target": {
-          "mean_return": -1.5481093,
-          "std_return": 1.722083407974123,
-          "success_rate": 0.84,
+          "mean_return": -1.60424716,
+          "std_return": 1.973614183640788,
+          "success_rate": 0.82,
           "episodes": 50
         }
       }
@@ -1229,15 +1091,15 @@
       "lr": "1e-3",
       "evaluations": {
         "source": {
-          "mean_return": -0.64220212,
-          "std_return": 0.628869977577707,
-          "success_rate": 1.0,
+          "mean_return": -0.6288946,
+          "std_return": 0.5867514211338222,
+          "success_rate": 0.96,
           "episodes": 50
         },
         "target": {
-          "mean_return": -0.5850576,
-          "std_return": 0.5749437121669216,
-          "success_rate": 0.94,
+          "mean_return": -0.8490907200000001,
+          "std_return": 0.9827055050068467,
+          "success_rate": 0.9,
           "episodes": 50
         }
       }
@@ -1252,15 +1114,15 @@
       "lr": "1e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.66611128,
-          "std_return": 1.6878459342549252,
-          "success_rate": 0.24,
+          "mean_return": -3.50014568,
+          "std_return": 2.009143887934684,
+          "success_rate": 0.26,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.69214474,
-          "std_return": 2.1220568002966163,
-          "success_rate": 0.18,
+          "mean_return": -3.0746654600000003,
+          "std_return": 2.064498728719378,
+          "success_rate": 0.22,
           "episodes": 50
         }
       }
@@ -1275,15 +1137,15 @@
       "lr": "1e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.86095498,
-          "std_return": 1.8771732322873294,
-          "success_rate": 0.18,
+          "mean_return": -3.49856536,
+          "std_return": 1.9188940691589491,
+          "success_rate": 0.22,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.49562882,
-          "std_return": 1.9225660184210132,
-          "success_rate": 0.2,
+          "mean_return": -3.6739377199999996,
+          "std_return": 1.6943993903990882,
+          "success_rate": 0.16,
           "episodes": 50
         }
       }
@@ -1298,14 +1160,14 @@
       "lr": "1e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.25567752,
-          "std_return": 1.987433762017947,
-          "success_rate": 0.18,
+          "mean_return": -3.753887780000001,
+          "std_return": 1.9706352535172131,
+          "success_rate": 0.16,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.6842698399999994,
-          "std_return": 1.602875794893408,
+          "mean_return": -3.64997114,
+          "std_return": 1.7457301585863494,
           "success_rate": 0.26,
           "episodes": 50
         }
@@ -1321,15 +1183,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -3.0416797000000004,
-          "std_return": 1.9292942614031303,
-          "success_rate": 0.4,
+          "mean_return": -2.5058653,
+          "std_return": 2.109088046730835,
+          "success_rate": 0.38,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.879039,
-          "std_return": 2.034719230782036,
-          "success_rate": 0.34,
+          "mean_return": -2.70785884,
+          "std_return": 2.157195042078063,
+          "success_rate": 0.42,
           "episodes": 50
         }
       }
@@ -1344,15 +1206,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -1.6844219600000003,
-          "std_return": 1.949007145298282,
-          "success_rate": 0.7,
+          "mean_return": -1.6118907799999997,
+          "std_return": 2.0613050644846074,
+          "success_rate": 0.68,
           "episodes": 50
         },
         "target": {
-          "mean_return": -2.12912096,
-          "std_return": 2.165191265883104,
-          "success_rate": 0.66,
+          "mean_return": -1.8727390200000003,
+          "std_return": 2.134865372767243,
+          "success_rate": 0.58,
           "episodes": 50
         }
       }
@@ -1367,15 +1229,15 @@
       "lr": "3e-4",
       "evaluations": {
         "source": {
-          "mean_return": -2.51878174,
-          "std_return": 2.0810426995411873,
-          "success_rate": 0.3,
+          "mean_return": -3.04558782,
+          "std_return": 2.0214976284300676,
+          "success_rate": 0.48,
           "episodes": 50
         },
         "target": {
-          "mean_return": -3.35636072,
-          "std_return": 2.050501410767172,
-          "success_rate": 0.34,
+          "mean_return": -3.3621418799999994,
+          "std_return": 1.7699773240478947,
+          "success_rate": 0.28,
           "episodes": 50
         }
       }
@@ -1391,74 +1253,34 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -3.46512428,
-          "std": 0.3300663350715502,
-          "median": -3.6283803599999995,
-          "min": -3.6817484400000007,
-          "max": -3.08524404
+          "mean": -3.4043384533333327,
+          "std": 0.4544816408166932,
+          "median": -3.5754618199999992,
+          "min": -3.7484174999999995,
+          "max": -2.8891360399999995
         },
         "success_rate": {
-          "mean": 0.2333333333333333,
-          "std": 0.05773502691896256,
-          "median": 0.2,
-          "min": 0.2,
-          "max": 0.3
+          "mean": 0.15333333333333335,
+          "std": 0.04163331998932266,
+          "median": 0.14,
+          "min": 0.12,
+          "max": 0.2
         }
       },
       "target_eval": {
         "return": {
-          "mean": -3.46512428,
-          "std": 0.3300663350715502,
-          "median": -3.6283803599999995,
-          "min": -3.6817484400000007,
-          "max": -3.08524404
+          "mean": -3.2429111733333333,
+          "std": 0.24041411453469594,
+          "median": -3.28853282,
+          "min": -3.45724576,
+          "max": -2.9829549399999995
         },
         "success_rate": {
-          "mean": 0.2333333333333333,
-          "std": 0.05773502691896256,
-          "median": 0.2,
-          "min": 0.2,
-          "max": 0.3
-        }
-      }
-    },
-    {
-      "algorithm": "ppo",
-      "train_env": "source",
-      "strategy": "none",
-      "comparison_mode": "eqtime",
-      "lr": "3e-4",
-      "n_seeds": 3,
-      "source_eval": {
-        "return": {
-          "mean": -3.46512428,
-          "std": 0.3300663350715502,
-          "median": -3.6283803599999995,
-          "min": -3.6817484400000007,
-          "max": -3.08524404
-        },
-        "success_rate": {
-          "mean": 0.2333333333333333,
-          "std": 0.05773502691896256,
-          "median": 0.2,
-          "min": 0.2,
-          "max": 0.3
-        }
-      },
-      "target_eval": {
-        "return": {
-          "mean": -3.46512428,
-          "std": 0.3300663350715502,
-          "median": -3.6283803599999995,
-          "min": -3.6817484400000007,
-          "max": -3.08524404
-        },
-        "success_rate": {
-          "mean": 0.2333333333333333,
-          "std": 0.05773502691896256,
-          "median": 0.2,
-          "min": 0.2,
-          "max": 0.3
+          "mean": 0.11333333333333334,
+          "std": 0.023094010767585035,
+          "median": 0.1,
+          "min": 0.1,
+          "max": 0.14
         }
       }
     },
@@ -1471,74 +1293,34 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -3.46512428,
-          "std": 0.3300663350715502,
-          "median": -3.6283803599999995,
-          "min": -3.6817484400000007,
-          "max": -3.08524404
+          "mean": -3.2249755466666667,
+          "std": 0.15542226066740417,
+          "median": -3.305305,
+          "min": -3.3237945,
+          "max": -3.04582714
         },
         "success_rate": {
-          "mean": 0.2333333333333333,
-          "std": 0.05773502691896256,
+          "mean": 0.18000000000000002,
+          "std": 0.034641016151377546,
           "median": 0.2,
-          "min": 0.2,
-          "max": 0.3
+          "min": 0.14,
+          "max": 0.2
         }
       },
       "target_eval": {
         "return": {
-          "mean": -3.46512428,
-          "std": 0.3300663350715502,
-          "median": -3.6283803599999995,
-          "min": -3.6817484400000007,
-          "max": -3.08524404
+          "mean": -3.6271589133333335,
+          "std": 0.1132248179808303,
+          "median": -3.56550954,
+          "min": -3.75783036,
+          "max": -3.5581368399999995
         },
         "success_rate": {
-          "mean": 0.2333333333333333,
-          "std": 0.05773502691896256,
-          "median": 0.2,
-          "min": 0.2,
-          "max": 0.3
-        }
-      }
-    },
-    {
-      "algorithm": "ppo",
-      "train_env": "target",
-      "strategy": "none",
-      "comparison_mode": "eqtime",
-      "lr": "3e-4",
-      "n_seeds": 3,
-      "source_eval": {
-        "return": {
-          "mean": -3.46512428,
-          "std": 0.3300663350715502,
-          "median": -3.6283803599999995,
-          "min": -3.6817484400000007,
-          "max": -3.08524404
-        },
-        "success_rate": {
-          "mean": 0.2333333333333333,
-          "std": 0.05773502691896256,
-          "median": 0.2,
-          "min": 0.2,
-          "max": 0.3
-        }
-      },
-      "target_eval": {
-        "return": {
-          "mean": -3.46512428,
-          "std": 0.3300663350715502,
-          "median": -3.6283803599999995,
-          "min": -3.6817484400000007,
-          "max": -3.08524404
-        },
-        "success_rate": {
-          "mean": 0.2333333333333333,
-          "std": 0.05773502691896256,
-          "median": 0.2,
-          "min": 0.2,
-          "max": 0.3
+          "mean": 0.14666666666666667,
+          "std": 0.03055050463303893,
+          "median": 0.14,
+          "min": 0.12,
+          "max": 0.18
         }
       }
     },
@@ -1551,34 +1333,34 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -1.9286598333333334,
-          "std": 0.888994920185224,
-          "median": -2.3692495599999996,
-          "min": -2.5113111,
-          "max": -0.90541884
+          "mean": -1.5317890599999997,
+          "std": 0.4655431969832798,
+          "median": -1.63565222,
+          "min": -1.9366285399999998,
+          "max": -1.0230864199999998
         },
         "success_rate": {
-          "mean": 0.7200000000000001,
-          "std": 0.13856406460551018,
-          "median": 0.64,
-          "min": 0.64,
-          "max": 0.88
+          "mean": 0.7533333333333334,
+          "std": 0.1171893055416463,
+          "median": 0.8,
+          "min": 0.62,
+          "max": 0.84
         }
       },
       "target_eval": {
         "return": {
-          "mean": -2.1657491399999995,
-          "std": 0.3153751640095255,
-          "median": -1.9860037,
-          "min": -2.5299030599999996,
-          "max": -1.9813406599999999
+          "mean": -1.7974807400000001,
+          "std": 0.40094422070301344,
+          "median": -1.6037800000000002,
+          "min": -2.2584963,
+          "max": -1.53016592
         },
         "success_rate": {
-          "mean": 0.64,
-          "std": 0.0721110255092798,
-          "median": 0.62,
-          "min": 0.58,
-          "max": 0.72
+          "mean": 0.7600000000000001,
+          "std": 0.13114877048604,
+          "median": 0.78,
+          "min": 0.62,
+          "max": 0.88
         }
       }
     },
@@ -1591,33 +1373,33 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -1.0817131,
-          "std": 0.33426156609867785,
-          "median": -0.9174199399999999,
-          "min": -1.46632722,
-          "max": -0.86139214
+          "mean": -0.7908508733333331,
+          "std": 0.3263123537553551,
+          "median": -0.66532772,
+          "min": -1.1612854999999997,
+          "max": -0.5459394000000001
         },
         "success_rate": {
-          "mean": 0.8933333333333332,
-          "std": 0.10263202878893767,
-          "median": 0.92,
-          "min": 0.78,
-          "max": 0.98
+          "mean": 0.8333333333333334,
+          "std": 0.1847520861406802,
+          "median": 0.94,
+          "min": 0.62,
+          "max": 0.94
         }
       },
       "target_eval": {
         "return": {
-          "mean": -1.1060304066666669,
-          "std": 0.31451451506379363,
-          "median": -0.98869734,
-          "min": -1.46234454,
-          "max": -0.8670493400000001
+          "mean": -1.00591202,
+          "std": 0.22656182278330925,
+          "median": -0.94535712,
+          "min": -1.25659838,
+          "max": -0.8157805599999999
         },
         "success_rate": {
-          "mean": 0.8999999999999999,
-          "std": 0.07211102550927981,
+          "mean": 0.86,
+          "std": 0.14,
           "median": 0.92,
-          "min": 0.82,
+          "min": 0.7,
           "max": 0.96
         }
       }
@@ -1631,34 +1413,34 @@
       "n_seeds": 6,
       "source_eval": {
         "return": {
-          "mean": -2.44836044,
-          "std": 0.7532673525405916,
-          "median": -2.65951646,
-          "min": -3.25551132,
-          "max": -1.3895167400000004
+          "mean": -2.4312742733333335,
+          "std": 0.5632646720771594,
+          "median": -2.5731269300000004,
+          "min": -3.04558782,
+          "max": -1.6118907799999997
         },
         "success_rate": {
-          "mean": 0.5,
-          "std": 0.16733200530681508,
-          "median": 0.45,
-          "min": 0.3,
-          "max": 0.7
+          "mean": 0.53,
+          "std": 0.17742604092973502,
+          "median": 0.49,
+          "min": 0.34,
+          "max": 0.8
         }
       },
       "target_eval": {
         "return": {
-          "mean": -2.6407132,
-          "std": 0.4531962164976058,
-          "median": -2.63545929,
-          "min": -3.35636072,
-          "max": -2.12912096
+          "mean": -2.60222413,
+          "std": 0.5824159881575848,
+          "median": -2.6121587,
+          "min": -3.3621418799999994,
+          "max": -1.8727390200000003
         },
         "success_rate": {
-          "mean": 0.4266666666666667,
-          "std": 0.14179797835888447,
-          "median": 0.36,
-          "min": 0.3,
-          "max": 0.66
+          "mean": 0.4266666666666666,
+          "std": 0.1269120430324351,
+          "median": 0.44,
+          "min": 0.28,
+          "max": 0.58
         }
       }
     },
@@ -1671,233 +1453,73 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -3.8188033200000002,
-          "std": 0.4177657040466121,
-          "median": -3.7673453200000004,
-          "min": -4.25991436,
-          "max": -3.42915028
+          "mean": -3.4412203133333334,
+          "std": 0.07665654688380458,
+          "median": -3.40964032,
+          "min": -3.52862214,
+          "max": -3.38539848
         },
         "success_rate": {
-          "mean": 0.18000000000000002,
-          "std": 0.0529150262212918,
-          "median": 0.16,
-          "min": 0.14,
-          "max": 0.24
+          "mean": 0.19999999999999998,
+          "std": 0.0721110255092798,
+          "median": 0.22,
+          "min": 0.12,
+          "max": 0.26
         }
       },
       "target_eval": {
         "return": {
-          "mean": -3.1567357333333335,
-          "std": 0.3397545578239931,
-          "median": -3.2537834400000003,
-          "min": -3.43740706,
-          "max": -2.7790166999999997
+          "mean": -3.67117264,
+          "std": 0.18125883839595391,
+          "median": -3.5744899000000006,
+          "min": -3.880275019999999,
+          "max": -3.5587530000000003
         },
         "success_rate": {
-          "mean": 0.18666666666666668,
-          "std": 0.04163331998932265,
-          "median": 0.2,
-          "min": 0.14,
-          "max": 0.22
-        }
-      }
-    },
-    {
-      "algorithm": "sac",
-      "train_env": "source",
-      "strategy": "udr_0.1-15.0",
-      "comparison_mode": "eqsteps",
-      "lr": "3e-4",
-      "n_seeds": 3,
-      "source_eval": {
-        "return": {
-          "mean": -1.3320011266666667,
-          "std": 0.24342209241536505,
-          "median": -1.40384848,
-          "min": -1.53141292,
-          "max": -1.06074198
-        },
-        "success_rate": {
-          "mean": 0.8866666666666667,
-          "std": 0.011547005383792525,
-          "median": 0.88,
-          "min": 0.88,
-          "max": 0.9
-        }
-      },
-      "target_eval": {
-        "return": {
-          "mean": -0.9985579933333332,
-          "std": 0.2840241640667358,
-          "median": -1.0489277399999999,
-          "min": -1.2540275199999997,
-          "max": -0.69271872
-        },
-        "success_rate": {
-          "mean": 0.9199999999999999,
-          "std": 0.019999999999999962,
-          "median": 0.92,
-          "min": 0.9,
-          "max": 0.94
-        }
-      }
-    },
-    {
-      "algorithm": "sac",
-      "train_env": "source",
-      "strategy": "udr_0.1-15.0",
-      "comparison_mode": "eqsteps",
-      "lr": "1e-3",
-      "n_seeds": 3,
-      "source_eval": {
-        "return": {
-          "mean": -2.143463993333333,
-          "std": 2.097854184524002,
-          "median": -1.4788649,
-          "min": -4.49311904,
-          "max": -0.45840803999999996
-        },
-        "success_rate": {
-          "mean": 0.6533333333333333,
-          "std": 0.48428641663104005,
-          "median": 0.86,
-          "min": 0.1,
-          "max": 1.0
-        }
-      },
-      "target_eval": {
-        "return": {
-          "mean": -1.6194638200000002,
-          "std": 1.516283071824348,
-          "median": -0.96194422,
-          "min": -3.3535226400000004,
-          "max": -0.5429246000000001
-        },
-        "success_rate": {
-          "mean": 0.7000000000000001,
-          "std": 0.4014971979976946,
-          "median": 0.88,
-          "min": 0.24,
-          "max": 0.98
-        }
-      }
-    },
-    {
-      "algorithm": "sac",
-      "train_env": "source",
-      "strategy": "udr_0.5-2.0",
-      "comparison_mode": "eqsteps",
-      "lr": "3e-4",
-      "n_seeds": 3,
-      "source_eval": {
-        "return": {
-          "mean": -2.0734771000000003,
-          "std": 1.1324214967647075,
-          "median": -2.39290484,
-          "min": -3.0118765600000006,
-          "max": -0.8156498999999999
-        },
-        "success_rate": {
-          "mean": 0.6333333333333333,
-          "std": 0.30022213997860536,
-          "median": 0.46,
-          "min": 0.46,
-          "max": 0.98
-        }
-      },
-      "target_eval": {
-        "return": {
-          "mean": -2.19165534,
-          "std": 0.946489687668729,
-          "median": -2.41945436,
-          "min": -3.0034574199999997,
-          "max": -1.15205424
-        },
-        "success_rate": {
-          "mean": 0.5666666666666668,
-          "std": 0.2914332399252586,
-          "median": 0.44,
-          "min": 0.36,
-          "max": 0.9
-        }
-      }
-    },
-    {
-      "algorithm": "sac",
-      "train_env": "source",
-      "strategy": "udr_0.5-2.0",
-      "comparison_mode": "eqsteps",
-      "lr": "1e-3",
-      "n_seeds": 3,
-      "source_eval": {
-        "return": {
-          "mean": -2.9871378000000006,
-          "std": 0.7938339230803741,
-          "median": -3.12388694,
-          "min": -3.7037135800000005,
-          "max": -2.1338128800000002
-        },
-        "success_rate": {
-          "mean": 0.42,
-          "std": 0.2884441020371191,
-          "median": 0.34,
-          "min": 0.18,
-          "max": 0.74
-        }
-      },
-      "target_eval": {
-        "return": {
-          "mean": -2.8907380466666663,
-          "std": 0.7027982184898368,
-          "median": -3.2815933,
-          "min": -3.3112239399999996,
-          "max": -2.0793969
-        },
-        "success_rate": {
-          "mean": 0.42,
-          "std": 0.23065125189341595,
-          "median": 0.34,
-          "min": 0.24,
-          "max": 0.68
-        }
-      }
-    },
-    {
-      "algorithm": "sac",
-      "train_env": "source",
-      "strategy": "udr_0.5-5.5",
-      "comparison_mode": "eqsteps",
-      "lr": "3e-4",
-      "n_seeds": 3,
-      "source_eval": {
-        "return": {
-          "mean": -0.8765215999999999,
-          "std": 0.258288851821342,
-          "median": -0.9394502400000002,
-          "min": -1.0975312799999997,
-          "max": -0.5925832799999999
-        },
-        "success_rate": {
-          "mean": 0.9333333333333332,
+          "mean": 0.21333333333333335,
           "std": 0.08326663997864532,
-          "median": 0.96,
-          "min": 0.84,
-          "max": 1.0
+          "median": 0.24,
+          "min": 0.12,
+          "max": 0.28
+        }
+      }
+    },
+    {
+      "algorithm": "sac",
+      "train_env": "source",
+      "strategy": "udr_0.1-15.0",
+      "comparison_mode": "eqsteps",
+      "lr": "3e-4",
+      "n_seeds": 3,
+      "source_eval": {
+        "return": {
+          "mean": -1.0494534533333333,
+          "std": 0.48473264611528455,
+          "median": -1.1651198,
+          "min": -1.4658899399999998,
+          "max": -0.51735062
+        },
+        "success_rate": {
+          "mean": 0.8533333333333334,
+          "std": 0.06110100926607787,
+          "median": 0.84,
+          "min": 0.8,
+          "max": 0.92
         }
       },
       "target_eval": {
         "return": {
-          "mean": -1.0288288266666668,
-          "std": 0.3962158478644414,
-          "median": -0.80408208,
-          "min": -1.4863162,
-          "max": -0.7960881999999998
+          "mean": -1.0834565733333332,
+          "std": 0.4049852425020716,
+          "median": -1.2924456599999998,
+          "min": -1.3412543399999999,
+          "max": -0.61666972
         },
         "success_rate": {
-          "mean": 0.9199999999999999,
-          "std": 0.0529150262212918,
-          "median": 0.94,
-          "min": 0.86,
+          "mean": 0.8933333333333332,
+          "std": 0.07023769168568493,
+          "median": 0.9,
+          "min": 0.82,
           "max": 0.96
         }
       }
@@ -1905,39 +1527,199 @@
     {
       "algorithm": "sac",
       "train_env": "source",
+      "strategy": "udr_0.1-15.0",
+      "comparison_mode": "eqsteps",
+      "lr": "1e-3",
+      "n_seeds": 3,
+      "source_eval": {
+        "return": {
+          "mean": -2.4255467866666667,
+          "std": 2.4498021419198146,
+          "median": -1.7163818999999998,
+          "min": -5.15169926,
+          "max": -0.40855919999999996
+        },
+        "success_rate": {
+          "mean": 0.6466666666666666,
+          "std": 0.37806525010020864,
+          "median": 0.78,
+          "min": 0.22,
+          "max": 0.94
+        }
+      },
+      "target_eval": {
+        "return": {
+          "mean": -1.92911666,
+          "std": 2.123998612515341,
+          "median": -0.9800488599999998,
+          "min": -4.36217624,
+          "max": -0.4451248799999999
+        },
+        "success_rate": {
+          "mean": 0.6333333333333333,
+          "std": 0.4875790534193746,
+          "median": 0.82,
+          "min": 0.08,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "algorithm": "sac",
+      "train_env": "source",
+      "strategy": "udr_0.5-2.0",
+      "comparison_mode": "eqsteps",
+      "lr": "3e-4",
+      "n_seeds": 3,
+      "source_eval": {
+        "return": {
+          "mean": -1.7524736533333336,
+          "std": 0.8861616318602576,
+          "median": -2.21942378,
+          "min": -2.3075102400000005,
+          "max": -0.73048694
+        },
+        "success_rate": {
+          "mean": 0.7066666666666667,
+          "std": 0.22030282189144404,
+          "median": 0.6,
+          "min": 0.56,
+          "max": 0.96
+        }
+      },
+      "target_eval": {
+        "return": {
+          "mean": -2.0815086866666666,
+          "std": 0.9322454319053456,
+          "median": -2.32619598,
+          "min": -2.8670073400000002,
+          "max": -1.0513227400000003
+        },
+        "success_rate": {
+          "mean": 0.6066666666666667,
+          "std": 0.2809507667427397,
+          "median": 0.58,
+          "min": 0.34,
+          "max": 0.9
+        }
+      }
+    },
+    {
+      "algorithm": "sac",
+      "train_env": "source",
+      "strategy": "udr_0.5-2.0",
+      "comparison_mode": "eqsteps",
+      "lr": "1e-3",
+      "n_seeds": 3,
+      "source_eval": {
+        "return": {
+          "mean": -2.5619565066666667,
+          "std": 0.9417034713127114,
+          "median": -3.0245446000000005,
+          "min": -3.1829034000000003,
+          "max": -1.47842152
+        },
+        "success_rate": {
+          "mean": 0.41333333333333333,
+          "std": 0.2914332399252586,
+          "median": 0.32,
+          "min": 0.18,
+          "max": 0.74
+        }
+      },
+      "target_eval": {
+        "return": {
+          "mean": -2.53389878,
+          "std": 0.7401891329700084,
+          "median": -2.8271832600000004,
+          "min": -3.08250334,
+          "max": -1.6920097400000003
+        },
+        "success_rate": {
+          "mean": 0.3466666666666667,
+          "std": 0.1747378989610821,
+          "median": 0.3,
+          "min": 0.2,
+          "max": 0.54
+        }
+      }
+    },
+    {
+      "algorithm": "sac",
+      "train_env": "source",
+      "strategy": "udr_0.5-5.5",
+      "comparison_mode": "eqsteps",
+      "lr": "3e-4",
+      "n_seeds": 3,
+      "source_eval": {
+        "return": {
+          "mean": -0.9324985933333334,
+          "std": 0.24895533539504258,
+          "median": -1.05666934,
+          "min": -1.09494602,
+          "max": -0.64588042
+        },
+        "success_rate": {
+          "mean": 0.9333333333333332,
+          "std": 0.07023769168568493,
+          "median": 0.94,
+          "min": 0.86,
+          "max": 1.0
+        }
+      },
+      "target_eval": {
+        "return": {
+          "mean": -0.9594234,
+          "std": 0.2976649597319799,
+          "median": -1.00786992,
+          "min": -1.22989342,
+          "max": -0.64050686
+        },
+        "success_rate": {
+          "mean": 0.8533333333333334,
+          "std": 0.07023769168568493,
+          "median": 0.86,
+          "min": 0.78,
+          "max": 0.92
+        }
+      }
+    },
+    {
+      "algorithm": "sac",
+      "train_env": "source",
       "strategy": "udr_0.5-5.5",
       "comparison_mode": "eqsteps",
       "lr": "1e-3",
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -0.5140828933333332,
-          "std": 0.06557888755130362,
-          "median": -0.4785113200000001,
-          "min": -0.5897615799999999,
-          "max": -0.47397577999999996
+          "mean": -0.6384504666666667,
+          "std": 0.15254671423314278,
+          "median": -0.5633713400000001,
+          "min": -0.81398584,
+          "max": -0.53799422
         },
         "success_rate": {
-          "mean": 0.9933333333333333,
-          "std": 0.011547005383792525,
+          "mean": 1.0,
+          "std": 0.0,
           "median": 1.0,
-          "min": 0.98,
+          "min": 1.0,
           "max": 1.0
         }
       },
       "target_eval": {
         "return": {
-          "mean": -0.6180782266666666,
-          "std": 0.0993674193845655,
-          "median": -0.5984129,
-          "min": -0.7258079799999999,
-          "max": -0.5300138
+          "mean": -0.50862982,
+          "std": 0.11410354567135761,
+          "median": -0.46850428,
+          "min": -0.63737596,
+          "max": -0.42000922
         },
         "success_rate": {
-          "mean": 0.9933333333333333,
-          "std": 0.011547005383792525,
-          "median": 1.0,
-          "min": 0.98,
+          "mean": 0.98,
+          "std": 0.020000000000000018,
+          "median": 0.98,
+          "min": 0.96,
           "max": 1.0
         }
       }
@@ -1951,34 +1733,34 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -1.9942125400000001,
-          "std": 1.2618806948811887,
-          "median": -1.8831334000000002,
-          "min": -3.30796074,
-          "max": -0.79154348
+          "mean": -1.902593933333333,
+          "std": 0.6399996896152248,
+          "median": -2.2579264599999997,
+          "min": -2.28609048,
+          "max": -1.16376486
         },
         "success_rate": {
-          "mean": 0.82,
-          "std": 0.1442220510185596,
-          "median": 0.78,
-          "min": 0.7,
-          "max": 0.98
+          "mean": 0.7733333333333333,
+          "std": 0.16289055630494154,
+          "median": 0.7,
+          "min": 0.66,
+          "max": 0.96
         }
       },
       "target_eval": {
         "return": {
-          "mean": -1.4810974266666665,
-          "std": 0.49752126509495714,
-          "median": -1.6177223399999996,
-          "min": -1.8960319400000003,
-          "max": -0.929538
+          "mean": -1.5251495133333333,
+          "std": 0.6168192037321074,
+          "median": -1.4137531799999998,
+          "min": -2.1900759400000003,
+          "max": -0.97161942
         },
         "success_rate": {
-          "mean": 0.7133333333333334,
-          "std": 0.16289055630494156,
-          "median": 0.64,
-          "min": 0.6,
-          "max": 0.9
+          "mean": 0.7866666666666667,
+          "std": 0.17473789896108208,
+          "median": 0.74,
+          "min": 0.64,
+          "max": 0.98
         }
       }
     },
@@ -1991,33 +1773,33 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -1.8698898333333336,
-          "std": 1.547751125405479,
-          "median": -1.4454544599999999,
-          "min": -3.58557834,
-          "max": -0.5786367000000001
+          "mean": -1.602818313333333,
+          "std": 1.5066579362861872,
+          "median": -0.87276898,
+          "min": -3.3354281199999996,
+          "max": -0.6002578399999999
         },
         "success_rate": {
-          "mean": 0.7266666666666666,
-          "std": 0.4562163229580167,
-          "median": 0.98,
+          "mean": 0.7000000000000001,
+          "std": 0.43588989435406733,
+          "median": 0.9,
           "min": 0.2,
           "max": 1.0
         }
       },
       "target_eval": {
         "return": {
-          "mean": -1.4792414533333336,
-          "std": 1.5495353893096266,
-          "median": -0.5853881000000001,
-          "min": -3.26849058,
-          "max": -0.58384568
+          "mean": -1.5327075933333332,
+          "std": 1.7872455896025221,
+          "median": -0.52023212,
+          "min": -3.59632032,
+          "max": -0.48157034000000004
         },
         "success_rate": {
-          "mean": 0.7133333333333334,
-          "std": 0.4291076011134426,
-          "median": 0.92,
-          "min": 0.22,
+          "mean": 0.7133333333333333,
+          "std": 0.4623130252689549,
+          "median": 0.96,
+          "min": 0.18,
           "max": 1.0
         }
       }
@@ -2031,34 +1813,34 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -3.6020013,
-          "std": 0.24742237037565323,
-          "median": -3.5842238399999995,
-          "min": -3.85783294,
-          "max": -3.3639471199999997
+          "mean": -3.336415633333333,
+          "std": 0.3745087569470782,
+          "median": -3.2791024000000006,
+          "min": -3.7362773199999997,
+          "max": -2.9938671799999996
         },
         "success_rate": {
-          "mean": 0.28,
-          "std": 0.06928203230275509,
-          "median": 0.32,
+          "mean": 0.22666666666666668,
+          "std": 0.030550504633038933,
+          "median": 0.22,
           "min": 0.2,
-          "max": 0.32
+          "max": 0.26
         }
       },
       "target_eval": {
         "return": {
-          "mean": -3.48287026,
-          "std": 0.2976137454506542,
-          "median": -3.55844394,
-          "min": -3.73541152,
-          "max": -3.15475532
+          "mean": -3.559909913333333,
+          "std": 0.0680356954330131,
+          "median": -3.541270579999999,
+          "min": -3.6353225999999994,
+          "max": -3.5031365599999997
         },
         "success_rate": {
-          "mean": 0.22666666666666668,
-          "std": 0.12220201853215573,
-          "median": 0.2,
-          "min": 0.12,
-          "max": 0.36
+          "mean": 0.21999999999999997,
+          "std": 0.01999999999999999,
+          "median": 0.22,
+          "min": 0.2,
+          "max": 0.24
         }
       }
     },
@@ -2071,34 +1853,34 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -0.9877286066666665,
-          "std": 0.3022568947871662,
-          "median": -1.117856,
-          "min": -1.2031276999999998,
-          "max": -0.64220212
+          "mean": -1.2210439533333333,
+          "std": 0.5244813520897171,
+          "median": -1.4071184200000002,
+          "min": -1.62711884,
+          "max": -0.6288946
         },
         "success_rate": {
-          "mean": 0.9199999999999999,
-          "std": 0.09165151389911683,
-          "median": 0.94,
-          "min": 0.82,
-          "max": 1.0
+          "mean": 0.8866666666666667,
+          "std": 0.08082903768654756,
+          "median": 0.9,
+          "min": 0.8,
+          "max": 0.96
         }
       },
       "target_eval": {
         "return": {
-          "mean": -1.31195128,
-          "std": 0.6422485968960534,
-          "median": -1.5481093,
-          "min": -1.80268694,
-          "max": -0.5850576
+          "mean": -1.4994602733333335,
+          "std": 0.604822822687522,
+          "median": -1.60424716,
+          "min": -2.04504294,
+          "max": -0.8490907200000001
         },
         "success_rate": {
-          "mean": 0.8733333333333334,
-          "std": 0.05773502691896257,
-          "median": 0.84,
-          "min": 0.84,
-          "max": 0.94
+          "mean": 0.7799999999999999,
+          "std": 0.1442220510185596,
+          "median": 0.82,
+          "min": 0.62,
+          "max": 0.9
         }
       }
     },
@@ -2111,33 +1893,33 @@
       "n_seeds": 3,
       "source_eval": {
         "return": {
-          "mean": -3.5942479266666667,
-          "std": 0.30897161206208984,
-          "median": -3.66611128,
-          "min": -3.86095498,
-          "max": -3.25567752
+          "mean": -3.584199606666667,
+          "std": 0.14695639312302217,
+          "median": -3.50014568,
+          "min": -3.753887780000001,
+          "max": -3.49856536
         },
         "success_rate": {
-          "mean": 0.19999999999999998,
-          "std": 0.034641016151377546,
-          "median": 0.18,
-          "min": 0.18,
-          "max": 0.24
+          "mean": 0.21333333333333335,
+          "std": 0.050332229568471665,
+          "median": 0.22,
+          "min": 0.16,
+          "max": 0.26
         }
       },
       "target_eval": {
         "return": {
-          "mean": -3.6240144666666665,
-          "std": 0.11125492894706329,
-          "median": -3.6842698399999994,
-          "min": -3.69214474,
-          "max": -3.49562882
+          "mean": -3.46619144,
+          "std": 0.3392831325021098,
+          "median": -3.64997114,
+          "min": -3.6739377199999996,
+          "max": -3.0746654600000003
         },
         "success_rate": {
           "mean": 0.21333333333333335,
-          "std": 0.04163331998932266,
-          "median": 0.2,
-          "min": 0.18,
+          "std": 0.050332229568471665,
+          "median": 0.22,
+          "min": 0.16,
           "max": 0.26
         }
       }
