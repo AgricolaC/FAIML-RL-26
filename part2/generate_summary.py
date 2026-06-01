@@ -10,17 +10,10 @@ import re
 def parse_run_name(dir_name):
     # Handle sweep_ prefix (hyperparameter sweep runs)
     if dir_name.startswith("sweep_"):
-        parts = dir_name.split('_')
-        if len(parts) >= 4:
-            algo = parts[1]
-            env_type = "source"
-            strategy = parts[2]
-            seed_str = parts[-1].replace('seed', '')
-            try:
-                seed = int(seed_str)
-            except ValueError:
-                seed = -1
-            return algo, env_type, strategy, seed, "eqsteps", "default"
+        m = re.match(r'^sweep_(ppo|sac)_lr([\de.\-]+)(?:_default)?_seed(\d+)$', dir_name)
+        if m:
+            return m.group(1), "source", "none", int(m.group(3)), "eqsteps", m.group(2)
+        return None, None, None, None, None, None
 
     # Standard format:
     # {algo}_{env}_{strategy}[_{mass_range}][_lr{lr}]_seed{N}[_{mode}]
@@ -36,7 +29,7 @@ def parse_run_name(dir_name):
         algo, env_type, base_strategy, mass_range, lr, seed_str, mode = m.groups()
         strategy = f"{base_strategy}_{mass_range}" if mass_range else base_strategy
         comp_mode = mode if mode else "eqsteps"
-        lr_val = lr if lr else "default"
+        lr_val = lr if lr else "1e-3"
         return algo, env_type, strategy, int(seed_str), comp_mode, lr_val
 
     return None, None, None, None, None, None
