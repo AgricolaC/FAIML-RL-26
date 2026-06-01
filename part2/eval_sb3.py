@@ -34,16 +34,7 @@ def evaluate(model_path: str, algo: str, n_episodes: int, deterministic: bool, r
     # We must wrap the env in a Monitor to use evaluate_policy correctly with dict observations
     env = Monitor(env)
 
-    # For PPO, we must load the VecNormalize statistics if they exist
     if algo.lower() == "ppo":
-        vec_norm_path = os.path.join(os.path.dirname(model_path), "vec_normalize.pkl")
-        if os.path.exists(vec_norm_path):
-            from stable_baselines3.common.vec_env import DummyVecEnv, VecNormalize
-            # VecNormalize requires a vectorized environment
-            env = DummyVecEnv([lambda: env])
-            env = VecNormalize.load(vec_norm_path, env)
-            env.training = False
-            env.norm_reward = False
         model = PPO.load(model_path, env=env)
     elif algo.lower() == "sac":
         model = SAC.load(model_path, env=env)

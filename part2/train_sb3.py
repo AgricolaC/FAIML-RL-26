@@ -7,30 +7,9 @@ import panda_gym
 from stable_baselines3 import PPO, SAC
 from stable_baselines3.common.callbacks import EvalCallback, BaseCallback
 from stable_baselines3.common.env_util import make_vec_env
-from stable_baselines3.common.vec_env import SubprocVecEnv, DummyVecEnv, VecNormalize
+from stable_baselines3.common.vec_env import SubprocVecEnv, DummyVecEnv
 from rand_wrapper import RandomizationWrapper
 
-class SyncVecNormalizeCallback(BaseCallback):
-    """Callback to sync VecNormalize stats from training env to eval env."""
-    def __init__(self, eval_env, verbose=0):
-        super().__init__(verbose)
-        self.eval_env = eval_env
-    def _on_step(self) -> bool:
-        if self.training_env is not None and hasattr(self.training_env, "obs_rms"):
-            self.eval_env.obs_rms = self.training_env.obs_rms
-        return True
-
-class SaveVecNormalizeCallback(BaseCallback):
-    """Callback to save VecNormalize stats when a new best model is found."""
-    def __init__(self, save_path: str):
-        super().__init__()
-        self.save_path = save_path
-
-    def _on_step(self) -> bool:
-        vec_norm = self.model.get_vec_normalize_env()
-        if vec_norm is not None:
-            vec_norm.save(os.path.join(self.save_path, "vec_normalize.pkl"))
-        return True
 
 class TimeLimitCallback(BaseCallback):
     """Callback to stop training after a certain wall-clock time limit."""
@@ -164,11 +143,7 @@ def main() -> None:
     # Speed optimization: use 4 parallel environments for PPO
     if args.algo == "ppo":
         env = make_vec_env("PandaPush-v3", n_envs=4, env_kwargs=env_kwargs, vec_env_cls=SubprocVecEnv, seed=args.seed, **vec_env_kwargs)
-        env = VecNormalize(env, norm_obs=True, norm_reward=True, clip_obs=10.)
-        
         eval_env = make_vec_env("PandaPush-v3", n_envs=1, env_kwargs=env_kwargs, vec_env_cls=DummyVecEnv, seed=args.seed)
-        eval_env = VecNormalize(eval_env, norm_obs=True, norm_reward=False, clip_obs=10.)
-        eval_env.training = False
     else:
         env = make_vec_env("PandaPush-v3", n_envs=1, env_kwargs=env_kwargs, vec_env_cls=DummyVecEnv, seed=args.seed, **vec_env_kwargs)
         eval_env = make_vec_env("PandaPush-v3", n_envs=1, env_kwargs=env_kwargs, vec_env_cls=DummyVecEnv, seed=args.seed)
@@ -178,8 +153,6 @@ def main() -> None:
     # Setup evaluation callback
     eval_freq = 10000 // (env.num_envs if hasattr(env, "num_envs") else 1)
     
-    save_vec_normalize = SaveVecNormalizeCallback(save_path=out_dir) if args.algo == "ppo" else None
-    
     eval_callback = EvalCallback(
         eval_env,
         best_model_save_path=out_dir,
@@ -187,12 +160,9 @@ def main() -> None:
         eval_freq=eval_freq,
         deterministic=True,
         render=False,
-        callback_on_new_best=save_vec_normalize
     )
     
     callbacks = [eval_callback]
-    if args.algo == "ppo":
-        callbacks.append(SyncVecNormalizeCallback(eval_env))
     if args.comparison_mode == "eqtime":
         callbacks.append(TimeLimitCallback(args.time_limit))
 
@@ -225,8 +195,6 @@ def main() -> None:
 
     # Save final model as well
     model.save(os.path.join(out_dir, "final_model"))
-    if args.algo == "ppo":
-        env.save(os.path.join(out_dir, "vec_normalize.pkl"))
     print(f"Training finished. Best model saved to {out_dir}/best_model.zip")
     
     # Paranoid engineering: always close vectorized environments to prevent zombie sub-processes
