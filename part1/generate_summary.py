@@ -468,6 +468,7 @@ def aggregate_config(run_summaries, cfg):
 
     # --- IQM aggregation (robust central tendency) ---
     iqm_return, iqm_return_lo, iqm_return_hi = iqm_ci('final_eval_mean')
+    iqm_peak_return, iqm_peak_return_lo, iqm_peak_return_hi = iqm_ci('peak_eval_mean')
     iqm_velocity, iqm_velocity_lo, iqm_velocity_hi = iqm_ci('final_velocity')
     iqm_survival, iqm_survival_lo, iqm_survival_hi = iqm_ci('final_survival')
     iqm_drawdown, iqm_drawdown_lo, iqm_drawdown_hi = iqm_ci('drawdown')
@@ -509,6 +510,8 @@ def aggregate_config(run_summaries, cfg):
         # --- IQM aggregation (primary) ---
         'iqm_return': iqm_return,
         'iqm_return_ci': [iqm_return_lo, iqm_return_hi],
+        'iqm_peak_return': iqm_peak_return,
+        'iqm_peak_return_ci': [iqm_peak_return_lo, iqm_peak_return_hi],
         'iqm_velocity': iqm_velocity,
         'iqm_velocity_ci': [iqm_velocity_lo, iqm_velocity_hi],
         'iqm_survival': iqm_survival,
@@ -697,6 +700,8 @@ def derive_findings(per_config, cfg):
             'update_every': c['update_every'],
             'iqm_return': c.get('iqm_return'),
             'iqm_return_ci': c.get('iqm_return_ci'),
+            'iqm_peak_return': c.get('iqm_peak_return'),
+            'iqm_peak_return_ci': c.get('iqm_peak_return_ci'),
             'iqm_velocity': c.get('iqm_velocity'),
             'iqm_survival': c.get('iqm_survival'),
             'iqm_drawdown': c.get('iqm_drawdown'),
