@@ -4,7 +4,7 @@
 \subsection{Hopper: Policy-Gradient Study}
 Best configurations fall into two regimes (Table~\ref{tab:part1_ladder}):
 $(\eta{=}10^{-3},K{=}5)$ for vanilla REINFORCE, the constant baseline, and AC-MC;
-$(\eta{=}10^{-4},K{=}1)$ for the batch-mean, EMA, and AC-TD variants. ($\eta{=}10^{-2}$ destabilized all variants and is excluded from the reported best-config table, though it occasionally supports transient high-variance peaks).
+$(\eta{=}10^{-4},K{=}1)$ for the batch-mean, EMA, and AC-TD variants. ($\eta{=}10^{-2}$ destabilized all variants and is excluded from the reported best-config table).
 
 \textbf{Finding 1 — variance-reduction ladder.} Firstly, every
 variant except AC-TD beats vanilla REINFORCE ($235.9\to322$--$347$ IQM); AC-TD
@@ -28,7 +28,7 @@ $\ge 500$ (Table~\ref{tab:taxonomy}). The highest-return seeds in every variant
 column, confirming that peak return alone is not enough to judge capability. Genuine
 high-velocity locomotion appears only in the variance-reduced variants---AC-MC
 ($1.71$, $425$ steps), batch-mean ($1.94/273$; $1.58/315$), and EMA
-($1.33/229$)---each crossing the velocity threshold but tripping before step $500$
+($1.31/181$)---each crossing the velocity threshold but tripping before step $500$
 (\texttt{hopper-faller}); the vanilla REINFORCE
 discovers no hopping gait at all. Retention fails universally: the
 critic-reliant variants reach the highest peaks (AC-MC $666$, AC-TD $632$ IQM) yet

@@ -21,7 +21,8 @@ separate the steps that sustain a hop from those preceding a fall. They thus str
 consistent with this: dividing by the batch standard deviation compounds the
 centering EMA already performs, over-suppressing gradient magnitude.
 
-\textbf{Exploration bottleneck.} A single learned $\sigma_{\text{final}}$ stays high ($\sigma_{\text{final}}{\approx}0.86$--$0.97$): the variance of
+\textbf{Exploration bottleneck.} A single learned $\sigma_{\text{final}}$ stays high at
+convergence ($\sigma_{\text{final}}{\approx}0.90$--$0.97$): the variance of
 episodic updates never yields a gradient signal clean enough to shrink it. Since
 sustained hopping requires near-deterministic actuation, this persistent noise
 destabilizes almost any gait discovered. This gradient-level variance is distinct from
