@@ -9,15 +9,7 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Part 1 results — allow lightweight metadata, exclude binaries and large logs
-part1/results/plots/
-
-# Part 2 results — exclude large model files, TensorBoard logs, and videos
-# (This keeps the lightweight metrics files tracked by Git)
-part2/results/**/*.zip
-part2/results/**/*.pt
-part2/runs/
-part2/videos/
+# Part 1 and Part 2 results are now fully tracked
 
 # Claude Code / AI tooling (private, do not push)
 .claude/

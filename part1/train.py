@@ -178,7 +178,7 @@ def main():
     parser.add_argument('--algorithm', type=str, default='reinforce',
                         choices=VALID_ALGORITHMS,
                         help='Policy-gradient variant to train')
-    parser.add_argument('--episodes', type=int, default=3000,
+    parser.add_argument('--episodes', type=int, default=2000,
                         help='Total training episodes')
     parser.add_argument('--gamma', type=float, default=0.99,
                         help='Discount factor')
